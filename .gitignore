@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project artifacts (generated)
+output/
+
+# Data (usually large / not suitable for normal Git)
+data/
+
+# Medical imaging / arrays / checkpoints (large binary files)
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.dat
+*.pth
+*.pt
+
+# Figures (often generated in bulk under output/)
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+
